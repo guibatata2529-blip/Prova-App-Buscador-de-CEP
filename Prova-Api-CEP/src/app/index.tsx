@@ -29,7 +29,7 @@ return(
                borderColor:"#000000", borderWidth:2, width:200,
             fontSize:18 , marginTop:20,marginEnd:20, borderRadius:10}}
             value={cep}
-         onChange={(texto) => setCep(texto)}
+         onChangeText={(texto) => setCep(texto)}
            placeholder="Cep"
             />
            <TouchableOpacity style={styles.button} onPress={buscarCep}>
@@ -38,20 +38,20 @@ return(
         <TextInput
         style={styles.caixaTexto}
             value={bairro}
-            onChange={(texto) => setBairro(texto)}
+            onChangeText={(texto) => setBairro(texto)}
             placeholder="bairro"
             />
         
          <TextInput
          style={styles.caixaTexto}
             value={localidade}
-            onChange={(texto) => setLocalidade(texto)}
+            onChangeText={(texto) => setLocalidade(texto)}
             placeholder="localidade"
             />
         <TextInput
         style={styles.caixaTexto}
             value={uf}
-            onChange={(texto) => setUf(texto)}
+            onChangeText={(texto) => setUf(texto)}
             placeholder="uf"
             />
         </View>
